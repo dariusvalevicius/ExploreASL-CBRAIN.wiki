@@ -20,7 +20,7 @@ Select your directory, and if it is not included in the collection, your dataset
 - **Subject Quantity:** Select single or multiple depending on the number of subjects in the input collection.
 - **Dataset Description JSON:** If your input collection does not contain a dataset_description.json, you can enter this as a separate input.
 
-<img src="https://github.com/dariusvalevicius/ExploreASL-CBRAIN/blob/master/docs/guide/xasl_image_1.png" height="550">
+<img src="https://github.com/dariusvalevicius/ExploreASL-CBRAIN/blob/master/docs/guide/xasl_image_1.png" height="500">
 
 ### Import and Processing Modules
 
