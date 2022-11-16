@@ -27,7 +27,6 @@ Select your directory, and if it is not included in the collection, your dataset
 - **DCM2NII** and **NII2BIDS* will be automatically disabled.
 - Enable **DEFACE** if your data are not already anonymized/defaced.
 - Enable **BIDS2LEGACY**.
-
 - Enable **Structural** and **ASL**.
 - If your input collection contains multiple subjects, you will be able to enable the **Population** analysis module.
 
