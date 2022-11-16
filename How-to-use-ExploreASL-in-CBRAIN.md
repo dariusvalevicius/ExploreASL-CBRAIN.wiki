@@ -1,18 +1,13 @@
 This page will walk through the process of running an ExploreASL task through the CBRAIN interface.
 
-## Requirements
+There are two types of inputs that are accepted by ExploreASL on CBRAIN: DICOM (source) or BIDS (rawdata).
 
-1) BIDS directory
+## Case 1: BIDS directory
+
+### Requirements
 
 - A BIDS-valid collection, either single subject or complete dataset.
 - A dataset_description.json, must be provided as a separate input file for single subject.
-
-2) DICOM input
-
-- A file collection matching the directory structure specified by ExploreASL documentation.
-- A sourceStructure.json that describes the input data directory structure and naming scheme.
-
-## Case 1: BIDS directory
 
 This mode takes either a single BIDS subject, a complete BIDS dataset (top level folder), or an ExploreASL-formatted directory containing a rawdata directory (BIDS format).
 
@@ -28,6 +23,11 @@ Select your directory, and if it is not included in the collection, your dataset
 <img src="https://github.com/dariusvalevicius/ExploreASL-CBRAIN/blob/master/docs/guide/xasl_image_1.png" height="550">
 
 ## Case 2: DICOM Input
+
+### Requirements
+
+- A file collection matching the directory structure specified by ExploreASL documentation.
+- A sourceStructure.json that describes the input data directory structure and naming scheme.
 
 ExploreASL offers an option to run directly on DICOM-type input. xASL performs the conversion to BIDS-format data and subsequently performs perfusion analysis. However, this option requires a specific directory structure specified by xASL. Carefully review the [ExploreASL Docs](https://exploreasl.github.io/Documentation/1.9.0/Tutorials-Import/) to set this up correctly.
 
