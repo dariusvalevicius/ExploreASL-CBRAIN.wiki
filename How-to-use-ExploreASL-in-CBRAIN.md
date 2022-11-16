@@ -24,11 +24,13 @@ Select your directory, and if it is not included in the collection, your dataset
 
 ### Import and Processing Modules
 
-- **DCM2NII** and **NII2BIDS* will be automatically disabled.
+- **DCM2NII** and **NII2BIDS** will be automatically disabled.
 - Enable **DEFACE** if your data are not already anonymized/defaced.
 - Enable **BIDS2LEGACY**.
 - Enable **Structural** and **ASL**.
-- If your input collection contains multiple subjects, you will be able to enable the **Population** analysis module.
+- If your input collection contains multiple subjects, you will be able to enable the **Population** analysis module
+
+<img src="https://github.com/dariusvalevicius/ExploreASL-CBRAIN/blob/master/docs/guide/xasl_image_2.png" height="550">
 
 ## Case 2: DICOM Input
 
